@@ -342,6 +342,15 @@ If a gift can't do anything right now, it's **held** and retried every 10 second
 
 **During battles:** `healParty` and `giveHealingItem` apply immediately. A heal also updates the battle's copy of your active Pokémon, so it counts at once; the HP bar catches up on the next turn. All other effects wait and apply as soon as the battle ends.
 
+## Stream graphics
+
+Ready-made images that show your viewers what the default gifts do are in the [`assets`](assets) folder. They have transparent backgrounds and are sized for a 1080-wide stream layout.
+
+- `gift-strip-1-of-5.png` to `gift-strip-5-of-5.png`: three gifts each, cheapest first (1080×270). In OBS, add them to an **Image Slide Show** source to rotate them.
+- `gift-panel-1-of-2-help.png` and `gift-panel-2-of-2-hurt-and-chaos.png`: the same gifts on two larger cards (1080×652).
+
+The images list the default gift rules, so they won't match if you change what a gift does. TikTok's gift names can differ by region; check them against your own gift tray.
+
 ## Things to know
 
 - **Level-ups work like a Rare Candy, minus the animation.** After each level gained from `levelUp`, the extension applies the game's own level-up rules straight to the Pokémon:
