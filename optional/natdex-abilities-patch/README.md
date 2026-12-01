@@ -8,8 +8,8 @@ What it changes, how to set it up and what to know first: see [Optional: Nat. De
 
 | File | What it is |
 | --- | --- |
-| `pokefirered_natdex_1.2.2_abilities.bps` | The ROM patch for FireRed. Apply it to a Nat. Dex FireRed 1.2.2 ROM (CRC32 `34AAFED7`). The patched ROM has CRC32 `1F90D684`. |
-| `pokeemerald_natdex_1.2.2_abilities.bps` | The ROM patch for Emerald. Apply it to a Nat. Dex Emerald 1.2.2 ROM (CRC32 `7B4291C4`). The patched ROM has CRC32 `46D3F144`. |
+| `pokefirered_natdex_1.2.2_abilities.bps` | The ROM patch for FireRed. Apply it to a Nat. Dex FireRed 1.2.2 ROM (CRC32 `34AAFED7`). The patched ROM has CRC32 `C6139534`. |
+| `pokeemerald_natdex_1.2.2_abilities.bps` | The ROM patch for Emerald. Apply it to a Nat. Dex Emerald 1.2.2 ROM (CRC32 `7B4291C4`). The patched ROM has CRC32 `FBD96568`. |
 | `randomizer_natdex_1.2.2_abilities.jar` | The randomizer that matches the patched ROMs. One file for both games. Use it only with the patched ROMs. |
 | `NatDexSplitCategories.lua` | An Ironmon Tracker extension that makes the Tracker show the patched FireRed ROM's moves, abilities and items correctly. Not tried on Emerald yet. |
 | `randomizer-license-GPL-3.0.txt` | The randomizer's license. |
@@ -18,6 +18,8 @@ What it changes, how to set it up and what to know first: see [Optional: Nat. De
 No ROM is included. You supply your own game file.
 
 The FireRed patch was updated on 28 November 2026 (five move animations now use battle backgrounds the game has). The earlier patch made a ROM with CRC32 `EBD4339B`; that ROM still works with this randomizer.
+
+Both patches were updated on 1 December 2026: the title screen now reads "Pokémon Community Kaizo", with the Nat. Dex credit kept on screen. Nothing else changed, so ROMs made with the earlier patches (CRC32 `1F90D684` for FireRed, `46D3F144` for Emerald) still work with this randomizer.
 
 ## About the randomizer
 

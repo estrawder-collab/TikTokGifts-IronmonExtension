@@ -421,7 +421,7 @@ The extension detects the patched ROM by itself. Nothing needs to be switched on
 ### How to set it up
 
 1. **Make the base ROM.** Make a Nat. Dex 1.2.2 ROM the usual way, with CyanSMP64's Nat. Dex 1.2.2 patch applied to FireRed (US) v1.1 or to Emerald (US). Its CRC32 is `34AAFED7` for FireRed and `7B4291C4` for Emerald.
-2. **Apply the patch.** Apply the `.bps` for your game to that ROM with a BPS patcher such as Floating IPS (Flips) or Rom Patcher JS. A BPS patcher refuses the wrong starting ROM, so an error here means step 1 doesn't match. The result has CRC32 `1F90D684` for FireRed and `46D3F144` for Emerald.
+2. **Apply the patch.** Apply the `.bps` for your game to that ROM with a BPS patcher such as Floating IPS (Flips) or Rom Patcher JS. A BPS patcher refuses the wrong starting ROM, so an error here means step 1 doesn't match. The result has CRC32 `C6139534` for FireRed and `FBD96568` for Emerald.
 3. **Randomize with the matching randomizer.** Use `randomizer_natdex_1.2.2_abilities.jar` with the patched ROM and your usual Nat. Dex settings file. If the Tracker makes your ROMs for you (Quickload), point its randomizer and source ROM settings at this jar and the patched ROM. The randomizer needs Java.
 4. **Add the Tracker extension (FireRed).** Copy `NatDexSplitCategories.lua` into the Tracker's `extensions` folder and enable it, with CyanSMP64's NatDexExtension enabled too. It was made for the FireRed patch and hasn't been tried on Emerald yet.
 5. **Start a new game.** Save states made on the unpatched ROM won't work.
@@ -452,6 +452,7 @@ It does nothing on a ROM without the patch, so it is safe to leave enabled.
 - **The FireRed patch has only been tested in single battles.** In doubles, a few animation effects aimed at a partner Pokémon draw on the main target instead.
 - **The Emerald patch is new.** It was tested in an emulator test bench: the same battle checks as FireRed, every move used once, the bag and Exp. Candies, and one double battle. It hasn't had a full playthrough, and the Battle Frontier, link battles and contests are untested.
 - **The FireRed patch was updated on 28 November 2026.** Five move animations (Thunderous Kick, Double Shock, Hurricane, Jungle Healing and one Fickle Beam variant) asked for a battle background the game doesn't have; they now use ones it has. A ROM made with the earlier patch (CRC32 `EBD4339B`) still works with the new randomizer.
+- **Both patches were updated on 1 December 2026.** The title screen now reads "Pokémon Community Kaizo", with the Nat. Dex credit kept on screen. Nothing else changed: ROMs made with the earlier patches (CRC32 `1F90D684` for FireRed, `46D3F144` for Emerald) still work with the randomizer, and your saves carry over.
 - **It is an unofficial fan modification.** It isn't made or supported by CyanSMP64 or the Nat. Dex project, so please don't report its bugs to them. Report them here instead.
 - **It is a patch, not a game.** No ROM is included or will be. You supply your own game file.
 
