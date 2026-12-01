@@ -1,3 +1,5 @@
+![TikTok Gifts: your viewers' TikTok LIVE gifts change your Pokémon run](assets/tiktok-gifts-banner.png)
+
 # TikTok Gifts – Ironmon Tracker extension
 
 Lets TikTok LIVE gifts change your Pokémon game while you play in BizHawk. Works with FireRed, LeafGreen, Emerald, Ruby and Sapphire, and with the Nat. Dex builds of FireRed and Emerald.
